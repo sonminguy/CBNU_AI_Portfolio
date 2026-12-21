@@ -1,0 +1,26 @@
+{
+ "config": "af_only",
+ "model": "ConvAE",
+ "seed": 1,
+ "params": {},
+ "sensors": [
+  "Accelerometer1RMS",
+  "Accelerometer2RMS",
+  "Current",
+  "Pressure",
+  "Temperature",
+  "Thermocouple",
+  "Voltage",
+  "Volume Flow RateRMS"
+ ],
+ "data": "af_only",
+ "info": {
+  "AF": {
+   "epochs": 81,
+   "best_val": 0.2625712454319,
+   "n_train_windows": 1052,
+   "fit_seconds": 6.95,
+   "params": 12648
+  }
+ }
+}

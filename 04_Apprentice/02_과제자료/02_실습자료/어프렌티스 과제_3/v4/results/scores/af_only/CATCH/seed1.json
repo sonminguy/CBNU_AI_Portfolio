@@ -1,0 +1,26 @@
+{
+ "config": "af_only",
+ "model": "CATCH",
+ "seed": 1,
+ "params": {},
+ "sensors": [
+  "Accelerometer1RMS",
+  "Accelerometer2RMS",
+  "Current",
+  "Pressure",
+  "Temperature",
+  "Thermocouple",
+  "Voltage",
+  "Volume Flow RateRMS"
+ ],
+ "data": "af_only",
+ "info": {
+  "AF": {
+   "epochs": 35,
+   "best_val": 0.015505854040384293,
+   "n_train_windows": 1051,
+   "fit_seconds": 26.07,
+   "params": 5105888
+  }
+ }
+}

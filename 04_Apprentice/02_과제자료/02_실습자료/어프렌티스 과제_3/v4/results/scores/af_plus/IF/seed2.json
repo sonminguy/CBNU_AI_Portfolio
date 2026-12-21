@@ -1,0 +1,122 @@
+{
+ "config": "af_plus",
+ "model": "IF",
+ "seed": 2,
+ "params": {},
+ "sensors": [
+  "Accelerometer1RMS",
+  "Accelerometer2RMS",
+  "Current",
+  "Pressure",
+  "Temperature",
+  "Thermocouple",
+  "Voltage",
+  "Volume Flow RateRMS"
+ ],
+ "data": "af_plus",
+ "info": {
+  "valve1/0": {
+   "n_train": 9805
+  },
+  "valve1/1": {
+   "n_train": 9805
+  },
+  "valve1/2": {
+   "n_train": 9805
+  },
+  "valve1/3": {
+   "n_train": 9805
+  },
+  "valve1/4": {
+   "n_train": 9805
+  },
+  "valve1/5": {
+   "n_train": 9805
+  },
+  "valve1/6": {
+   "n_train": 9805
+  },
+  "valve1/7": {
+   "n_train": 9805
+  },
+  "valve1/8": {
+   "n_train": 9805
+  },
+  "valve1/9": {
+   "n_train": 9805
+  },
+  "valve1/10": {
+   "n_train": 9805
+  },
+  "valve1/11": {
+   "n_train": 9805
+  },
+  "valve1/12": {
+   "n_train": 9805
+  },
+  "valve1/13": {
+   "n_train": 9805
+  },
+  "valve1/14": {
+   "n_train": 9805
+  },
+  "valve1/15": {
+   "n_train": 9805
+  },
+  "valve2/0": {
+   "n_train": 9805
+  },
+  "valve2/1": {
+   "n_train": 9805
+  },
+  "valve2/2": {
+   "n_train": 9805
+  },
+  "valve2/3": {
+   "n_train": 9805
+  },
+  "other/1": {
+   "n_train": 9805
+  },
+  "other/3": {
+   "n_train": 9805
+  },
+  "other/4": {
+   "n_train": 9805
+  },
+  "other/5": {
+   "n_train": 9805
+  },
+  "other/6": {
+   "n_train": 9805
+  },
+  "other/7": {
+   "n_train": 9805
+  },
+  "other/8": {
+   "n_train": 9805
+  },
+  "other/9": {
+   "n_train": 9805
+  },
+  "other/10": {
+   "n_train": 9805
+  },
+  "other/11": {
+   "n_train": 9805
+  },
+  "other/12": {
+   "n_train": 9805
+  },
+  "other/13": {
+   "n_train": 9805
+  },
+  "other/14": {
+   "n_train": 9805
+  },
+  "other/2": {
+   "n_train": 9509,
+   "n_train_normal": 104
+  }
+ }
+}

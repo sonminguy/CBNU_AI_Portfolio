@@ -1,0 +1,118 @@
+{
+ "picks": [
+  "valve1/15",
+  "valve2/1",
+  "other/4",
+  "other/10"
+ ],
+ "stats": {
+  "valve1/15": {
+   "group": "valve1",
+   "IF": {
+    "f1": 0.8082595870206489,
+    "delay_s": 13,
+    "after_gt_s": 0,
+    "before_gt_s": 0
+   },
+   "PCA": {
+    "f1": 0.8567454798331016,
+    "delay_s": 0,
+    "after_gt_s": 3,
+    "before_gt_s": 4
+   },
+   "ConvAE": {
+    "f1": 0.9187749667110519,
+    "delay_s": 59,
+    "after_gt_s": 2,
+    "before_gt_s": 0
+   },
+   "CATCH": {
+    "f1": 0.8715846994535519,
+    "delay_s": 85,
+    "after_gt_s": 9,
+    "before_gt_s": 0
+   }
+  },
+  "valve2/1": {
+   "group": "valve2",
+   "IF": {
+    "f1": 0.16145833333333331,
+    "delay_s": 147,
+    "after_gt_s": 20,
+    "before_gt_s": 0
+   },
+   "PCA": {
+    "f1": 0.8310810810810811,
+    "delay_s": 34,
+    "after_gt_s": 8,
+    "before_gt_s": 5
+   },
+   "ConvAE": {
+    "f1": 0.9032258064516129,
+    "delay_s": 53,
+    "after_gt_s": 7,
+    "before_gt_s": 0
+   },
+   "CATCH": {
+    "f1": 0.8378378378378378,
+    "delay_s": 85,
+    "after_gt_s": 11,
+    "before_gt_s": 0
+   }
+  },
+  "other/4": {
+   "group": "other_low",
+   "IF": {
+    "f1": 0.6655405405405406,
+    "delay_s": 93,
+    "after_gt_s": 0,
+    "before_gt_s": 0
+   },
+   "PCA": {
+    "f1": 0.8788659793814434,
+    "delay_s": 3,
+    "after_gt_s": 0,
+    "before_gt_s": 40
+   },
+   "ConvAE": {
+    "f1": 0.8467153284671534,
+    "delay_s": 75,
+    "after_gt_s": 0,
+    "before_gt_s": 0
+   },
+   "CATCH": {
+    "f1": 0.38445807770961143,
+    "delay_s": 107,
+    "after_gt_s": 0,
+    "before_gt_s": 0
+   }
+  },
+  "other/10": {
+   "group": "other_high",
+   "IF": {
+    "f1": 0.7878302642113691,
+    "delay_s": 94,
+    "after_gt_s": 171,
+    "before_gt_s": 0
+   },
+   "PCA": {
+    "f1": 0.8442964196502915,
+    "delay_s": 8,
+    "after_gt_s": 97,
+    "before_gt_s": 11
+   },
+   "ConvAE": {
+    "f1": 0.8961156278229451,
+    "delay_s": 82,
+    "after_gt_s": 25,
+    "before_gt_s": 0
+   },
+   "CATCH": {
+    "f1": 0.8232931726907631,
+    "delay_s": 171,
+    "after_gt_s": 0,
+    "before_gt_s": 0
+   }
+  }
+ }
+}

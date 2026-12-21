@@ -1,0 +1,258 @@
+{
+ "config": "base",
+ "model": "ConvAE",
+ "seed": 0,
+ "params": {},
+ "sensors": [
+  "Accelerometer1RMS",
+  "Accelerometer2RMS",
+  "Current",
+  "Pressure",
+  "Temperature",
+  "Thermocouple",
+  "Voltage",
+  "Volume Flow RateRMS"
+ ],
+ "data": "file",
+ "info": {
+  "valve1/0": {
+   "epochs": 11,
+   "best_val": 0.6599382758140564,
+   "n_train_windows": 307,
+   "fit_seconds": 0.62,
+   "params": 12648
+  },
+  "valve1/1": {
+   "epochs": 64,
+   "best_val": 0.41855931282043457,
+   "n_train_windows": 307,
+   "fit_seconds": 1.79,
+   "params": 12648
+  },
+  "valve1/2": {
+   "epochs": 92,
+   "best_val": 0.469982385635376,
+   "n_train_windows": 307,
+   "fit_seconds": 2.54,
+   "params": 12648
+  },
+  "valve1/3": {
+   "epochs": 84,
+   "best_val": 0.3204589784145355,
+   "n_train_windows": 307,
+   "fit_seconds": 2.44,
+   "params": 12648
+  },
+  "valve1/4": {
+   "epochs": 100,
+   "best_val": 0.47061166167259216,
+   "n_train_windows": 307,
+   "fit_seconds": 2.84,
+   "params": 12648
+  },
+  "valve1/5": {
+   "epochs": 69,
+   "best_val": 0.4312783181667328,
+   "n_train_windows": 307,
+   "fit_seconds": 1.97,
+   "params": 12648
+  },
+  "valve1/6": {
+   "epochs": 84,
+   "best_val": 0.4040490984916687,
+   "n_train_windows": 307,
+   "fit_seconds": 2.38,
+   "params": 12648
+  },
+  "valve1/7": {
+   "epochs": 100,
+   "best_val": 0.3866546154022217,
+   "n_train_windows": 307,
+   "fit_seconds": 2.81,
+   "params": 12648
+  },
+  "valve1/8": {
+   "epochs": 83,
+   "best_val": 0.36166149377822876,
+   "n_train_windows": 307,
+   "fit_seconds": 2.33,
+   "params": 12648
+  },
+  "valve1/9": {
+   "epochs": 52,
+   "best_val": 0.48464518785476685,
+   "n_train_windows": 307,
+   "fit_seconds": 1.47,
+   "params": 12648
+  },
+  "valve1/10": {
+   "epochs": 76,
+   "best_val": 0.46536165475845337,
+   "n_train_windows": 307,
+   "fit_seconds": 2.11,
+   "params": 12648
+  },
+  "valve1/11": {
+   "epochs": 77,
+   "best_val": 0.3896508514881134,
+   "n_train_windows": 307,
+   "fit_seconds": 2.2,
+   "params": 12648
+  },
+  "valve1/12": {
+   "epochs": 100,
+   "best_val": 0.4439626932144165,
+   "n_train_windows": 307,
+   "fit_seconds": 2.81,
+   "params": 12648
+  },
+  "valve1/13": {
+   "epochs": 100,
+   "best_val": 0.37074747681617737,
+   "n_train_windows": 307,
+   "fit_seconds": 2.81,
+   "params": 12648
+  },
+  "valve1/14": {
+   "epochs": 48,
+   "best_val": 0.4183371961116791,
+   "n_train_windows": 307,
+   "fit_seconds": 1.34,
+   "params": 12648
+  },
+  "valve1/15": {
+   "epochs": 79,
+   "best_val": 0.5290490984916687,
+   "n_train_windows": 307,
+   "fit_seconds": 2.22,
+   "params": 12648
+  },
+  "valve2/0": {
+   "epochs": 71,
+   "best_val": 0.42647987604141235,
+   "n_train_windows": 307,
+   "fit_seconds": 2.01,
+   "params": 12648
+  },
+  "valve2/1": {
+   "epochs": 75,
+   "best_val": 0.3746732473373413,
+   "n_train_windows": 307,
+   "fit_seconds": 2.14,
+   "params": 12648
+  },
+  "valve2/2": {
+   "epochs": 54,
+   "best_val": 0.4252753257751465,
+   "n_train_windows": 307,
+   "fit_seconds": 1.53,
+   "params": 12648
+  },
+  "valve2/3": {
+   "epochs": 72,
+   "best_val": 0.4371577501296997,
+   "n_train_windows": 307,
+   "fit_seconds": 2.04,
+   "params": 12648
+  },
+  "other/1": {
+   "epochs": 60,
+   "best_val": 0.3309917449951172,
+   "n_train_windows": 307,
+   "fit_seconds": 1.66,
+   "params": 12648
+  },
+  "other/3": {
+   "epochs": 65,
+   "best_val": 0.38146933913230896,
+   "n_train_windows": 307,
+   "fit_seconds": 1.83,
+   "params": 12648
+  },
+  "other/4": {
+   "epochs": 62,
+   "best_val": 0.42387551069259644,
+   "n_train_windows": 307,
+   "fit_seconds": 1.77,
+   "params": 12648
+  },
+  "other/5": {
+   "epochs": 51,
+   "best_val": 0.6202173829078674,
+   "n_train_windows": 307,
+   "fit_seconds": 1.48,
+   "params": 12648
+  },
+  "other/6": {
+   "epochs": 67,
+   "best_val": 0.4844070076942444,
+   "n_train_windows": 307,
+   "fit_seconds": 1.94,
+   "params": 12648
+  },
+  "other/7": {
+   "epochs": 92,
+   "best_val": 0.6372843980789185,
+   "n_train_windows": 307,
+   "fit_seconds": 2.63,
+   "params": 12648
+  },
+  "other/8": {
+   "epochs": 31,
+   "best_val": 0.5053927898406982,
+   "n_train_windows": 307,
+   "fit_seconds": 0.89,
+   "params": 12648
+  },
+  "other/9": {
+   "epochs": 76,
+   "best_val": 0.46586737036705017,
+   "n_train_windows": 307,
+   "fit_seconds": 2.15,
+   "params": 12648
+  },
+  "other/10": {
+   "epochs": 81,
+   "best_val": 0.4627073109149933,
+   "n_train_windows": 307,
+   "fit_seconds": 2.27,
+   "params": 12648
+  },
+  "other/11": {
+   "epochs": 92,
+   "best_val": 0.43247509002685547,
+   "n_train_windows": 307,
+   "fit_seconds": 2.62,
+   "params": 12648
+  },
+  "other/12": {
+   "epochs": 100,
+   "best_val": 0.47088590264320374,
+   "n_train_windows": 307,
+   "fit_seconds": 2.84,
+   "params": 12648
+  },
+  "other/13": {
+   "epochs": 100,
+   "best_val": 0.24162916839122772,
+   "n_train_windows": 307,
+   "fit_seconds": 2.79,
+   "params": 12648
+  },
+  "other/14": {
+   "epochs": 47,
+   "best_val": 0.5105913281440735,
+   "n_train_windows": 307,
+   "fit_seconds": 1.33,
+   "params": 12648
+  },
+  "other/2": {
+   "epochs": 7,
+   "best_val": 0.9682303667068481,
+   "n_train_windows": 41,
+   "fit_seconds": 0.31,
+   "params": 12648,
+   "n_train_normal": 104
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "other2_base_auroc": {
+  "before": {
+   "CATCH": 0.2487,
+   "ConvAE": 0.1529,
+   "IF": 0.2533,
+   "PCA": 0.3282
+  },
+  "after": {
+   "CATCH": 0.3693,
+   "ConvAE": 0.6962,
+   "IF": 0.4264,
+   "PCA": 0.644
+  },
+  "note": "before = other/2를 앞 400행 전부(이상 296행 포함)로 학습한 2026-11-09 수정 전 실행, after = 정상 104행만 학습. 기본 구성(k=1, n=1), seed 평균"
+ },
+ "hotwater_recall_drop_therm": {
+  "IF": {
+   "base": 0.5044,
+   "drop_therm": 0.2594
+  },
+  "PCA": {
+   "base": 0.9669,
+   "drop_therm": 0.5762
+  },
+  "ConvAE": {
+   "base": 0.9967,
+   "drop_therm": 0.9978
+  },
+  "CATCH": {
+   "base": 0.5,
+   "drop_therm": 0.3389
+  }
+ }
+}

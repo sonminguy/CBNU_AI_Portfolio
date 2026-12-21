@@ -1,0 +1,23 @@
+{
+ "config": "af_only",
+ "model": "PCA",
+ "seed": 0,
+ "params": {},
+ "sensors": [
+  "Accelerometer1RMS",
+  "Accelerometer2RMS",
+  "Current",
+  "Pressure",
+  "Temperature",
+  "Thermocouple",
+  "Voltage",
+  "Volume Flow RateRMS"
+ ],
+ "data": "af_only",
+ "info": {
+  "AF": {
+   "n_components": 4,
+   "n_train": 9405
+  }
+ }
+}
